@@ -14,7 +14,7 @@ Extraheer de zip naar de folder 'ICAP' in de basis folder en maak meteen ook een
 
 De volledige folder structuur komt er als volgt uit te zien, b.v.:
 
-![Folder structuur Afspraken Programma](https://drive.google.com/open?id=0BzCJyqf9Z8V4WUZTMzVPV3ZmcFk)
+![Folder structuur Afspraken Programma](http://drive.google.com/open?id=0BzCJyqf9Z8V4WUZTMzVPV3ZmcFk)
 
 
 
